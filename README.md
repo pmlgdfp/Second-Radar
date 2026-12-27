@@ -6,9 +6,17 @@ A second map inside the radar.
 
 ![Second Radar](images/second-radar.png)
 
+## Install and use, in short
+
+1. Download [`Second-Radar-Setup.exe`](download/Second-Radar-Setup.exe?raw=true), close EuroScope and open the installer. Choose the **Plugins** folder of the package of your vACC.
+2. Open EuroScope: **OTHER SET** > **Plug-ins...** > **Load** > **Second-Radar.dll**. In the same window, move your displays to the list **Allowed to draw on types**.
+3. The window appears on the radar. Type `.LFR2ND` and press <kbd>Enter</kbd> to close it or open it again.
+
+## Introduction
+
 ### What it is
 
-The **Second Radar** opens another map in a window, with its own zoom and levels.
+The **Second Radar** opens another radar in a window, on top of the main radar. It has its own zoom, position and levels.
 
 ### What it is for
 
@@ -61,15 +69,16 @@ Everything is on the project page, in the folder [`download`](download). Choose 
 
 ## The window
 
-### The second radar
+### One radar inside the other
 
-![The second radar](images/second-radar-numbered.png)
+![One radar inside the other](images/second-radar-numbered.png)
 
 | No. | What it is |
 |---|---|
-| **1** | Title bar, with the menus below it. |
-| **2** | The aircraft have the same label and the same menus. |
-| **3** | The map is the same as the one of the radar. |
+| **1** | The main radar, the usual one. Here it shows the south of Portugal. |
+| **2** | The second radar: a separate window. Drag it by its title bar. |
+| **3** | Here it is closer, on the final of Faro. The zoom is its own. |
+| **4** | Pull the corner to change the size. |
 
 ## Step by step
 
@@ -85,6 +94,7 @@ Everything is on the project page, in the folder [`download`](download). Choose 
 2. **S000-315** changes the levels you see.
 3. **RROff** switches the range rings on.
 4. Pull the bottom corner to change the size.
+5. The aircraft have the same label and the same menus on both radars.
 
 ## Commands
 
