@@ -69,15 +69,15 @@ Está tudo na página do projeto, na pasta [`download`](download). Escolhe **um*
 
 ## A janela
 
-### Um radar dentro do outro
+### O radar grande e o pequeno
 
-![Um radar dentro do outro](images/second-radar-numbered.png)
+![O radar grande e o pequeno](images/second-radar-numbered.png)
 
 | N.º | O que é |
 |---|---|
-| **1** | O radar grande, o de sempre. Aqui mostra o sul de Portugal. |
-| **2** | O segundo radar: uma janela à parte. Arrasta-a pela barra de título. |
-| **3** | Aqui está mais perto, na final de Faro. O zoom é só dele. |
+| **1** | O radar grande, o de sempre. |
+| **2** | O segundo radar: uma janela pequena. Arrasta-a pela barra de título. |
+| **3** | Aqui mostra uma zona maior. O zoom é só dele. |
 | **4** | Puxa o canto para mudar o tamanho. |
 
 ## Passo a passo

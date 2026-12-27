@@ -69,15 +69,15 @@ Everything is on the project page, in the folder [`download`](download). Choose 
 
 ## The window
 
-### One radar inside the other
+### The main radar and the small one
 
-![One radar inside the other](images/second-radar-numbered.png)
+![The main radar and the small one](images/second-radar-numbered.png)
 
 | No. | What it is |
 |---|---|
-| **1** | The main radar, the usual one. Here it shows the south of Portugal. |
-| **2** | The second radar: a separate window. Drag it by its title bar. |
-| **3** | Here it is closer, on the final of Faro. The zoom is its own. |
+| **1** | The main radar, the usual one. |
+| **2** | The second radar: a small window. Drag it by its title bar. |
+| **3** | Here it shows a wider area. The zoom is its own. |
 | **4** | Pull the corner to change the size. |
 
 ## Step by step
