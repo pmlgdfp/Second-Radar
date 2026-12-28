@@ -2,13 +2,15 @@
 
 A second map inside the radar.
 
-**English** · [Português](README.pt.md) · [Download](download) · [Manual in PDF](manual/Second-Radar-Manual-EN.pdf)
+**English** · [Português](README.pt.md) · [Download](https://github.com/pmlgdfp/Second-Radar/releases/latest) · [Manual in PDF](manual/Second-Radar-Manual-EN.pdf)
+
+![Downloads](https://img.shields.io/github/downloads/pmlgdfp/Second-Radar/total?label=downloads)
 
 ![Second Radar](images/second-radar.png)
 
 ## Install and use, in short
 
-1. Download [`Second-Radar-Quick.exe`](download/Second-Radar-Quick.exe?raw=true), close EuroScope and double-click it. It installs everything by itself.
+1. Download [`Second-Radar-Quick.exe`](https://github.com/pmlgdfp/Second-Radar/releases/latest/download/Second-Radar-Quick.exe), close EuroScope and double-click it. It installs everything by itself.
 2. Open EuroScope: it is already on.
 3. The window appears on the radar. Type `.LFR2ND` and press <kbd>Enter</kbd> to close it or open it again.
 
@@ -33,14 +35,14 @@ The **Second Radar** opens another radar in a window, on top of the main radar. 
 
 ### What there is to download
 
-Everything is on the project page, in the folder [`download`](download). Choose **one** of these files:
+Everything is on the project page, in [Releases](https://github.com/pmlgdfp/Second-Radar/releases/latest). Choose **one** of these files:
 
 | File | What it is for |
 |---|---|
-| [`Second-Radar-Quick.exe`](download/Second-Radar-Quick.exe?raw=true) | Quick. Double-click it and it is done: it finds EuroScope, installs the tool and switches it on. Double-click it again to take it out. |
-| [`Second-Radar-Setup.exe`](download/Second-Radar-Setup.exe?raw=true) | Normal. Installer where you choose the folder. |
-| [`Second-Radar.zip`](download/Second-Radar.zip?raw=true) | The plug-in, this manual and the licences, to copy by hand. |
-| [`Second-Radar.dll`](download/Second-Radar.dll?raw=true) | Only the plug-in. |
+| [`Second-Radar-Quick.exe`](https://github.com/pmlgdfp/Second-Radar/releases/latest/download/Second-Radar-Quick.exe) | Quick. Double-click it and it is done: it finds EuroScope, installs the tool and switches it on. Double-click it again to take it out. |
+| [`Second-Radar-Setup.exe`](https://github.com/pmlgdfp/Second-Radar/releases/latest/download/Second-Radar-Setup.exe) | Normal. Installer where you choose the folder. |
+| [`Second-Radar.zip`](https://github.com/pmlgdfp/Second-Radar/releases/latest/download/Second-Radar.zip) | The plug-in, this manual and the licences, to copy by hand. |
+| [`Second-Radar.dll`](https://github.com/pmlgdfp/Second-Radar/releases/latest/download/Second-Radar.dll) | Only the plug-in. |
 
 ### The quick way
 
